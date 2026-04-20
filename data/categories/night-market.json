@@ -1,0 +1,97 @@
+{
+  "_meta": {
+    "source": [
+      "食品藥物管理署 — 台灣食品營養成分資料庫（TFND）2024",
+      "衛生福利部 — 夜市小吃熱量調查（2021）",
+      "台灣癌症基金會 — 外食熱量資料庫"
+    ],
+    "updated": 2024,
+    "notes": "Night market portions vary by vendor. Values represent median estimates from published surveys. Deep-fried items absorb varying amounts of oil depending on batter thickness and oil temperature."
+  },
+  "items": [
+    {
+      "id": "oyster-vermicelli",
+      "name_zh": "蚵仔麵線",
+      "name_en": "Oyster vermicelli soup",
+      "category": "night-market",
+      "serving_description_zh": "一碗（約 300g）",
+      "per_100g": { "calories_kcal": 85, "carbohydrates_g": 14, "fat_g": 1.5, "protein_g": 4, "sodium_mg": 420, "fiber_g": 0.5 },
+      "per_serving": { "calories_kcal": 255, "carbohydrates_g": 42, "fat_g": 4.5, "protein_g": 12, "sodium_mg": 1260, "fiber_g": 1.5 },
+      "serving_size_g": 300,
+      "source": "夜市小吃熱量調查 2021",
+      "tags": ["soup", "oyster", "high-sodium", "low-fat"]
+    },
+    {
+      "id": "salt-crispy-chicken",
+      "name_zh": "鹽酥雞（一份）",
+      "name_en": "Salt and pepper crispy chicken",
+      "category": "night-market",
+      "serving_description_zh": "一份（約 150g，含炸物混合）",
+      "per_100g": { "calories_kcal": 320, "carbohydrates_g": 18, "fat_g": 20, "protein_g": 16, "sodium_mg": 580 },
+      "per_serving": { "calories_kcal": 480, "carbohydrates_g": 27, "fat_g": 30, "protein_g": 24, "sodium_mg": 870 },
+      "serving_size_g": 150,
+      "source": "TFND 2024；炸雞排估算",
+      "tags": ["fried", "chicken", "high-fat", "high-sodium", "popular"]
+    },
+    {
+      "id": "scallion-pancake",
+      "name_zh": "蔥油餅（一張）",
+      "name_en": "Scallion pancake",
+      "category": "night-market",
+      "serving_description_zh": "一張（約 120g）",
+      "per_100g": { "calories_kcal": 310, "carbohydrates_g": 35, "fat_g": 16, "protein_g": 6, "sodium_mg": 380 },
+      "per_serving": { "calories_kcal": 372, "carbohydrates_g": 42, "fat_g": 19, "protein_g": 7, "sodium_mg": 456 },
+      "serving_size_g": 120,
+      "source": "TFND 2024",
+      "tags": ["fried", "wheat", "breakfast", "night-market"]
+    },
+    {
+      "id": "stinky-tofu-fried",
+      "name_zh": "臭豆腐（炸，一份）",
+      "name_en": "Fried stinky tofu",
+      "category": "night-market",
+      "serving_description_zh": "一份（4 塊，約 200g 含泡菜）",
+      "per_100g": { "calories_kcal": 210, "carbohydrates_g": 8, "fat_g": 14, "protein_g": 12, "sodium_mg": 400 },
+      "per_serving": { "calories_kcal": 420, "carbohydrates_g": 16, "fat_g": 28, "protein_g": 24, "sodium_mg": 800 },
+      "serving_size_g": 200,
+      "source": "TFND 2024；炸臭豆腐",
+      "tags": ["fried", "tofu", "fermented", "high-fat"]
+    },
+    {
+      "id": "taiwanese-sausage",
+      "name_zh": "台灣香腸（一條）",
+      "name_en": "Taiwanese pork sausage (grilled)",
+      "category": "night-market",
+      "serving_description_zh": "一條（約 70g）",
+      "per_100g": { "calories_kcal": 290, "carbohydrates_g": 8, "fat_g": 22, "protein_g": 16, "sodium_mg": 860 },
+      "per_serving": { "calories_kcal": 203, "carbohydrates_g": 5.6, "fat_g": 15.4, "protein_g": 11.2, "sodium_mg": 602 },
+      "serving_size_g": 70,
+      "source": "TFND 2024；豬肉香腸",
+      "tags": ["pork", "grilled", "high-sodium", "processed-meat"]
+    },
+    {
+      "id": "oyster-omelette",
+      "name_zh": "蚵仔煎",
+      "name_en": "Oyster omelette (o-a-chian)",
+      "category": "night-market",
+      "serving_description_zh": "一份（約 200g）",
+      "per_100g": { "calories_kcal": 165, "carbohydrates_g": 18, "fat_g": 7, "protein_g": 7, "sodium_mg": 350 },
+      "per_serving": { "calories_kcal": 330, "carbohydrates_g": 36, "fat_g": 14, "protein_g": 14, "sodium_mg": 700 },
+      "serving_size_g": 200,
+      "source": "夜市小吃熱量調查 2021",
+      "tags": ["oyster", "egg", "taiwan-classic", "starch"]
+    },
+    {
+      "id": "bubble-waffle",
+      "name_zh": "雞蛋仔（港式格仔餅）",
+      "name_en": "Egg waffle (bubble waffle)",
+      "category": "night-market",
+      "serving_description_zh": "一份（約 120g）",
+      "per_100g": { "calories_kcal": 280, "carbohydrates_g": 38, "fat_g": 11, "protein_g": 6, "sodium_mg": 200 },
+      "per_serving": { "calories_kcal": 336, "carbohydrates_g": 45.6, "fat_g": 13.2, "protein_g": 7.2, "sodium_mg": 240 },
+      "serving_size_g": 120,
+      "source": "TFND 2024；蛋糕類估算",
+      "tags": ["sweet", "egg", "waffle", "dessert"]
+    }
+  ]
+}

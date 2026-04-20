@@ -1,0 +1,69 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Taiwan Food Calorie Database Entry",
+  "description": "Schema for a single food item in the Taiwan Food Calorie Database",
+  "type": "object",
+  "required": ["id", "name_zh", "per_100g_or_100ml"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique kebab-case identifier",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "name_zh": { "type": "string", "description": "Chinese name" },
+    "name_en": { "type": "string", "description": "English name (optional)" },
+    "category": {
+      "type": "string",
+      "enum": ["hand-shaken-beverage", "bento", "night-market", "convenience-store", "staple", "vegetable", "protein", "fruit", "snack", "other"]
+    },
+    "serving_size_g": { "type": "number", "description": "Typical serving size in grams (use serving_size_ml for liquids)" },
+    "serving_size_ml": { "type": "number", "description": "Typical serving size in ml (for beverages)" },
+    "serving_description_zh": { "type": "string", "description": "Human-readable serving description, e.g. '一碗（200g）'" },
+    "per_100g_or_100ml": {
+      "type": "object",
+      "required": ["calories_kcal"],
+      "properties": {
+        "calories_kcal":    { "type": "number" },
+        "carbohydrates_g":  { "type": "number" },
+        "sugar_g":          { "type": "number" },
+        "fat_g":            { "type": "number" },
+        "saturated_fat_g":  { "type": "number" },
+        "protein_g":        { "type": "number" },
+        "fiber_g":          { "type": "number" },
+        "sodium_mg":        { "type": "number" }
+      }
+    },
+    "per_serving": {
+      "type": "object",
+      "description": "Nutritional values for one typical serving (calculated from per_100g × serving_size / 100)",
+      "properties": {
+        "calories_kcal":    { "type": "number" },
+        "carbohydrates_g":  { "type": "number" },
+        "sugar_g":          { "type": "number" },
+        "fat_g":            { "type": "number" },
+        "protein_g":        { "type": "number" },
+        "fiber_g":          { "type": "number" },
+        "sodium_mg":        { "type": "number" }
+      }
+    },
+    "sugar_level_options": {
+      "type": "array",
+      "description": "For hand-shaken beverages: calorie estimates at different sugar levels",
+      "items": {
+        "type": "object",
+        "properties": {
+          "level_zh": { "type": "string" },
+          "level_en": { "type": "string" },
+          "sugar_percent": { "type": "number" },
+          "calories_kcal_per_serving": { "type": "number" }
+        }
+      }
+    },
+    "source": { "type": "string", "description": "Citation for the nutritional data" },
+    "notes": { "type": "string" },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

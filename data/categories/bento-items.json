@@ -1,0 +1,73 @@
+{
+  "_meta": {
+    "source": [
+      "食品藥物管理署 — 台灣食品營養成分資料庫（TFND）2024",
+      "衛生福利部 — 餐盒食品抽查調查報告（2022）",
+      "各連鎖便當品牌官方標示：池上便當、控肉飯品牌、鐵路餐廳"
+    ],
+    "updated": 2024,
+    "notes": "Values represent typical preparation. Bento calorie counts vary significantly with sauce amount, oil used in cooking, and rice portion size. Rice portion is assumed 200g (one standard bowl) unless noted."
+  },
+  "items": [
+    {
+      "id": "pork-chop-bento",
+      "name_zh": "排骨便當",
+      "name_en": "Pork chop bento",
+      "category": "bento",
+      "serving_description_zh": "一個便當（含白飯 200g、排骨 100g、配菜 150g）",
+      "per_100g": { "calories_kcal": 168, "carbohydrates_g": 22, "fat_g": 5.5, "protein_g": 8, "sodium_mg": 480 },
+      "per_serving": { "calories_kcal": 750, "carbohydrates_g": 98, "fat_g": 24, "protein_g": 35, "fiber_g": 3, "sodium_mg": 1450 },
+      "serving_size_g": 450,
+      "source": "TFND 2024；餐盒抽查報告 2022",
+      "tags": ["bento", "pork", "high-sodium"]
+    },
+    {
+      "id": "chicken-leg-bento",
+      "name_zh": "雞腿便當",
+      "name_en": "Chicken drumstick bento",
+      "category": "bento",
+      "serving_description_zh": "一個便當（含白飯 200g、雞腿 1 隻約 120g、配菜 150g）",
+      "per_100g": { "calories_kcal": 155, "carbohydrates_g": 20, "fat_g": 4.8, "protein_g": 9, "sodium_mg": 450 },
+      "per_serving": { "calories_kcal": 720, "carbohydrates_g": 95, "fat_g": 22, "protein_g": 40, "fiber_g": 3, "sodium_mg": 1380 },
+      "serving_size_g": 470,
+      "source": "TFND 2024",
+      "tags": ["bento", "chicken"]
+    },
+    {
+      "id": "braised-pork-rice-bento",
+      "name_zh": "控肉便當（焢肉便當）",
+      "name_en": "Braised pork belly bento",
+      "category": "bento",
+      "serving_description_zh": "一個便當（含白飯 200g、控肉 80g、配菜 150g）",
+      "per_100g": { "calories_kcal": 180, "carbohydrates_g": 23, "fat_g": 7, "protein_g": 7, "sodium_mg": 520 },
+      "per_serving": { "calories_kcal": 780, "carbohydrates_g": 100, "fat_g": 30, "protein_g": 30, "fiber_g": 2.5, "sodium_mg": 1550 },
+      "serving_size_g": 430,
+      "source": "TFND 2024；滷豬五花肉成分",
+      "tags": ["bento", "pork-belly", "high-fat", "high-sodium"]
+    },
+    {
+      "id": "minced-pork-rice",
+      "name_zh": "滷肉飯（一碗）",
+      "name_en": "Braised pork rice (lu rou fan)",
+      "category": "bento",
+      "serving_description_zh": "一碗（白飯 200g + 滷肉汁 50g）",
+      "per_100g": { "calories_kcal": 190, "carbohydrates_g": 30, "fat_g": 5.5, "protein_g": 6, "sodium_mg": 600 },
+      "per_serving": { "calories_kcal": 475, "carbohydrates_g": 75, "fat_g": 14, "protein_g": 15, "fiber_g": 1, "sodium_mg": 1500 },
+      "serving_size_g": 250,
+      "source": "TFND 2024；各店家滷肉汁約 250-400kcal/100g",
+      "tags": ["rice-bowl", "pork", "taiwan-classic", "high-sodium"]
+    },
+    {
+      "id": "self-service-buffet-standard",
+      "name_zh": "自助餐（標準一餐：飯+3菜+1肉）",
+      "name_en": "Taiwanese self-service buffet (standard meal)",
+      "category": "bento",
+      "serving_description_zh": "一盤（白飯 200g + 3 道蔬菜 150g + 1 道肉類 80g）",
+      "per_serving": { "calories_kcal": 650, "carbohydrates_g": 85, "fat_g": 18, "protein_g": 28, "fiber_g": 5, "sodium_mg": 1200 },
+      "serving_size_g": 430,
+      "notes": "Highly variable depending on dish selection and oil usage. Stir-fried vegetables add ~80-120 kcal from cooking oil per portion.",
+      "source": "估算值；TFND 各食材加總",
+      "tags": ["buffet", "mixed", "variable"]
+    }
+  ]
+}

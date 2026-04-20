@@ -1,0 +1,115 @@
+{
+  "_meta": {
+    "source": [
+      "衛生福利部國民健康署 — 手搖飲含糖量調查報告（2023）",
+      "食品藥物管理署 — 台灣食品營養成分資料庫（TFND）2024",
+      "各品牌官方公告營養標示（統一星巴克、路易莎、50嵐等）"
+    ],
+    "updated": 2024,
+    "notes": "Values represent median estimates across common chain shops. Actual values vary by shop, staff, and ingredient batch. Sugar level options assume linear sugar scaling (inexact but reasonable approximation). Ice level does not affect calorie content.",
+    "serving_size_note": "Standard serving in Taiwan is 500ml (大杯). Some shops offer 700ml (特大杯) — multiply per_100ml × 7."
+  },
+  "items": [
+    {
+      "id": "bubble-milk-tea",
+      "name_zh": "珍珠奶茶",
+      "name_en": "Bubble milk tea (boba)",
+      "category": "hand-shaken-beverage",
+      "serving_size_ml": 500,
+      "serving_description_zh": "500ml 大杯",
+      "per_100ml": { "calories_kcal": 80, "carbohydrates_g": 14.4, "sugar_g": 12.0, "fat_g": 2.2, "protein_g": 0.8, "sodium_mg": 16 },
+      "per_serving": { "calories_kcal": 400, "carbohydrates_g": 72, "sugar_g": 60, "fat_g": 11, "protein_g": 4, "sodium_mg": 80 },
+      "sugar_level_options": [
+        { "level_zh": "全糖", "level_en": "Full sugar (100%)", "sugar_percent": 100, "calories_kcal_per_serving": 400 },
+        { "level_zh": "少糖", "level_en": "Less sugar (70%)",  "sugar_percent": 70,  "calories_kcal_per_serving": 354 },
+        { "level_zh": "半糖", "level_en": "Half sugar (50%)",  "sugar_percent": 50,  "calories_kcal_per_serving": 322 },
+        { "level_zh": "微糖", "level_en": "Light sugar (30%)", "sugar_percent": 30,  "calories_kcal_per_serving": 291 },
+        { "level_zh": "無糖", "level_en": "No sugar (0%)",     "sugar_percent": 0,   "calories_kcal_per_serving": 245 }
+      ],
+      "source": "國健署手搖飲調查 2023；珍珠約加 135 kcal/份",
+      "tags": ["high-sugar", "milk-tea", "boba"]
+    },
+    {
+      "id": "green-tea-no-milk",
+      "name_zh": "綠茶（無加料）",
+      "name_en": "Green tea (plain, full sugar)",
+      "category": "hand-shaken-beverage",
+      "serving_size_ml": 500,
+      "serving_description_zh": "500ml 大杯",
+      "per_100ml": { "calories_kcal": 34, "carbohydrates_g": 8.5, "sugar_g": 8.5, "fat_g": 0, "protein_g": 0, "sodium_mg": 5 },
+      "per_serving": { "calories_kcal": 170, "carbohydrates_g": 42.5, "sugar_g": 42.5, "fat_g": 0, "protein_g": 0, "sodium_mg": 25 },
+      "sugar_level_options": [
+        { "level_zh": "全糖", "level_en": "Full sugar (100%)", "sugar_percent": 100, "calories_kcal_per_serving": 170 },
+        { "level_zh": "少糖", "level_en": "Less sugar (70%)",  "sugar_percent": 70,  "calories_kcal_per_serving": 119 },
+        { "level_zh": "半糖", "level_en": "Half sugar (50%)",  "sugar_percent": 50,  "calories_kcal_per_serving": 85 },
+        { "level_zh": "微糖", "level_en": "Light sugar (30%)", "sugar_percent": 30,  "calories_kcal_per_serving": 51 },
+        { "level_zh": "無糖", "level_en": "No sugar (0%)",     "sugar_percent": 0,   "calories_kcal_per_serving": 5 }
+      ],
+      "source": "TFND 2024",
+      "tags": ["tea", "low-calorie-option"]
+    },
+    {
+      "id": "taro-milk-tea",
+      "name_zh": "芋頭鮮奶茶",
+      "name_en": "Taro fresh milk tea",
+      "category": "hand-shaken-beverage",
+      "serving_size_ml": 500,
+      "serving_description_zh": "500ml 大杯",
+      "per_100ml": { "calories_kcal": 96, "carbohydrates_g": 15.0, "sugar_g": 12.5, "fat_g": 3.2, "protein_g": 1.5, "sodium_mg": 30 },
+      "per_serving": { "calories_kcal": 480, "carbohydrates_g": 75, "sugar_g": 62.5, "fat_g": 16, "protein_g": 7.5, "sodium_mg": 150 },
+      "sugar_level_options": [
+        { "level_zh": "全糖", "level_en": "Full sugar", "sugar_percent": 100, "calories_kcal_per_serving": 480 },
+        { "level_zh": "半糖", "level_en": "Half sugar", "sugar_percent": 50,  "calories_kcal_per_serving": 416 },
+        { "level_zh": "無糖", "level_en": "No sugar",   "sugar_percent": 0,   "calories_kcal_per_serving": 352 }
+      ],
+      "source": "各品牌標示估算；芋頭本身含糖約 20g/100g",
+      "tags": ["milk-tea", "taro", "high-calorie"]
+    },
+    {
+      "id": "wintermelon-lemon-tea",
+      "name_zh": "冬瓜檸檬（全糖）",
+      "name_en": "Winter melon lemon tea (full sugar)",
+      "category": "hand-shaken-beverage",
+      "serving_size_ml": 500,
+      "serving_description_zh": "500ml 大杯",
+      "per_100ml": { "calories_kcal": 52, "carbohydrates_g": 13.0, "sugar_g": 12.5, "fat_g": 0, "protein_g": 0, "sodium_mg": 8 },
+      "per_serving": { "calories_kcal": 260, "carbohydrates_g": 65, "sugar_g": 62.5, "fat_g": 0, "protein_g": 0, "sodium_mg": 40 },
+      "sugar_level_options": [
+        { "level_zh": "全糖", "level_en": "Full sugar", "sugar_percent": 100, "calories_kcal_per_serving": 260 },
+        { "level_zh": "半糖", "level_en": "Half sugar", "sugar_percent": 50,  "calories_kcal_per_serving": 130 },
+        { "level_zh": "無糖", "level_en": "No sugar",   "sugar_percent": 0,   "calories_kcal_per_serving": 10 }
+      ],
+      "source": "TFND 2024；冬瓜茶湯",
+      "tags": ["fruit-tea", "no-milk"]
+    },
+    {
+      "id": "tieguanyin-milk-tea",
+      "name_zh": "鐵觀音奶茶",
+      "name_en": "Tieguanyin milk tea",
+      "category": "hand-shaken-beverage",
+      "serving_size_ml": 500,
+      "serving_description_zh": "500ml 大杯",
+      "per_100ml": { "calories_kcal": 72, "carbohydrates_g": 11.5, "sugar_g": 10.0, "fat_g": 2.0, "protein_g": 1.2, "sodium_mg": 20 },
+      "per_serving": { "calories_kcal": 360, "carbohydrates_g": 57.5, "sugar_g": 50, "fat_g": 10, "protein_g": 6, "sodium_mg": 100 },
+      "sugar_level_options": [
+        { "level_zh": "全糖", "level_en": "Full sugar", "sugar_percent": 100, "calories_kcal_per_serving": 360 },
+        { "level_zh": "半糖", "level_en": "Half sugar", "sugar_percent": 50,  "calories_kcal_per_serving": 295 },
+        { "level_zh": "無糖", "level_en": "No sugar",   "sugar_percent": 0,   "calories_kcal_per_serving": 230 }
+      ],
+      "source": "各品牌標示估算",
+      "tags": ["milk-tea", "oolong"]
+    },
+    {
+      "id": "yakult-green-tea",
+      "name_zh": "養樂多綠茶",
+      "name_en": "Yakult green tea",
+      "category": "hand-shaken-beverage",
+      "serving_size_ml": 500,
+      "serving_description_zh": "500ml 大杯",
+      "per_100ml": { "calories_kcal": 58, "carbohydrates_g": 13.5, "sugar_g": 11.0, "fat_g": 0, "protein_g": 0.8, "sodium_mg": 18 },
+      "per_serving": { "calories_kcal": 290, "carbohydrates_g": 67.5, "sugar_g": 55, "fat_g": 0, "protein_g": 4, "sodium_mg": 90 },
+      "source": "養樂多官方標示 + 手搖茶成分估算",
+      "tags": ["tea", "yakult", "probiotic"]
+    }
+  ]
+}
